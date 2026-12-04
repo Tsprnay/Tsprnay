@@ -1,4 +1,4 @@
-### Hi there <img src='https://github.com/microsoft/fluentui-emoji/blob/main/assets/Waving%20hand/Dark/3D/waving_hand_3d_dark.png' style='height: 32px; width: auto;'>
+<!--### Hi there <img src='https://github.com/microsoft/fluentui-emoji/blob/main/assets/Waving%20hand/Dark/3D/waving_hand_3d_dark.png' style='height: 32px; width: auto;'>
 
 #### My name is yasno <img src='https://github.com/microsoft/fluentui-emoji/blob/main/assets/Mechanical%20arm/3D/mechanical_arm_3d.png' style='height: 32px; width: auto;'>
 
@@ -21,7 +21,7 @@
     <div><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tsprnay&langs_count=8&layout=compact&hide_border=true&card_width=445&theme=dark&count_private=true"/></div>
     <div><img src="http://github-readme-streak-stats.herokuapp.com?user=tsprnay&theme=dark&hide_border=true&count_private=true"></div>
   </ul>
-</details>
+</details> -->
 
 <!--
 **Tsprnay/Tsprnay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
